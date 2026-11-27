@@ -1,0 +1,37 @@
+Genere;Dispositivo;Mese;Ascolti
+Pop;Telefono;Gennaio;33
+Pop;Computer;Gennaio;34
+Pop;Smart speaker;Gennaio;53
+Rock;Telefono;Gennaio;73
+Rock;Computer;Gennaio;13
+Rock;Smart speaker;Gennaio;77
+Rap;Telefono;Gennaio;14
+Rap;Computer;Gennaio;12
+Rap;Smart speaker;Gennaio;53
+Dance;Telefono;Gennaio;76
+Dance;Computer;Gennaio;77
+Dance;Smart speaker;Gennaio;46
+Pop;Telefono;Febbraio;40
+Pop;Computer;Febbraio;31
+Pop;Smart speaker;Febbraio;60
+Rock;Telefono;Febbraio;23
+Rock;Computer;Febbraio;21
+Rock;Smart speaker;Febbraio;23
+Rap;Telefono;Febbraio;82
+Rap;Computer;Febbraio;47
+Rap;Smart speaker;Febbraio;58
+Dance;Telefono;Febbraio;54
+Dance;Computer;Febbraio;33
+Dance;Smart speaker;Febbraio;27
+Pop;Telefono;Marzo;52
+Pop;Computer;Marzo;60
+Pop;Smart speaker;Marzo;95
+Rock;Telefono;Marzo;82
+Rock;Computer;Marzo;99
+Rock;Smart speaker;Marzo;17
+Rap;Telefono;Marzo;69
+Rap;Computer;Marzo;59
+Rap;Smart speaker;Marzo;41
+Dance;Telefono;Marzo;75
+Dance;Computer;Marzo;86
+Dance;Smart speaker;Marzo;43
